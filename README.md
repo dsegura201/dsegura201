@@ -15,7 +15,6 @@ Me gusta crear software y analizar datos, y usar las matemáticas para resolver 
 - 📍 **Indicador de ubicación** que dice si estás dentro o fuera de la ETSIIT.
 - 📚 **Control de ruido** en la biblioteca, con aviso por vibración.
 - 👥 **Amigos** añadidos mediante código QR.
-- 🌐 **Bienvenida** en la que eliges el idioma antes de crear tu perfil.
 
 ## 🛠️ Habilidades y herramientas
 
