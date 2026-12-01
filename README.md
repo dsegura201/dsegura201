@@ -8,7 +8,6 @@ I enjoy building software and analysing data, and I like using mathematics to so
 
 ## 🛠️ Skills and tools
 
-### Languages, Backend & Graphics
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
