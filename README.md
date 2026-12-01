@@ -8,7 +8,7 @@ Me gusta crear software y analizar datos, y usar las matemáticas para resolver 
 
 ## ⭐ Proyecto destacado: ETSIIT Go
 
-**[ETSIIT Go](https://github.com/dsegura201/ETSIIT-Go)** es una aplicación **Android nativa** que funciona como punto de información de la **ETSIIT** (UGR). La hicimos en grupo, entre 5 personas, para la asignatura **Nuevos Paradigmas de Interacción (NPI)**.
+**[ETSIIT Go](https://github.com/dsegura201/ETSIIT-Go)** es una aplicación **Android nativa** que funciona como punto de información de la **ETSIIT** (UGR).
 
 - 🏫 **Pantalla de inicio** con la fachada de la escuela, buscador, tarjeta de la próxima clase y accesos rápidos.
 - 🧭 **Rutas** dentro de la facultad guiadas con fotos, y rutas por fuera con autobús y metro.
