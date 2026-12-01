@@ -1,4 +1,4 @@
-# David Segura Sánchez
+# Hola, soy David 👋
 
 **Computer Science and Mathematics double degree student · University of Granada (UGR)**
 
