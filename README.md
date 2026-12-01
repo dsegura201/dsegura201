@@ -28,15 +28,6 @@ Me gusta crear software y analizar datos, y usar las matemáticas para resolver 
 | Proyecto | Qué contiene | Tecnologías |
 |---|---|---|
 | 🤖 [**IA**](https://github.com/dsegura201/IA) | Agentes con Dijkstra y A* para el juego Belkan, y jugador de ParCheckers con minimax y poda alfa-beta | C++ |
-| 🧠 [**IC**](https://github.com/dsegura201/IC) | Sistemas expertos con factores de certeza, lógica difusa y razonamiento bayesiano, y una ontología | CLIPS · Protégé |
 | 📊 [**AA**](https://github.com/dsegura201/AA) | Aprendizaje automático: KNN, Random Forest, regresión, SVR, K-Means, DBSCAN, reglas de asociación y autoencoder | Python · scikit-learn · TensorFlow |
 | 🎨 [**IG**](https://github.com/dsegura201/IG) | Gráficos 3D: mallas, superficies de revolución, modelos jerárquicos, luces, texturas e interacción | Godot 4 · GDScript |
 | 🧬 [**MH**](https://github.com/dsegura201/MH) | Clustering con restricciones con búsqueda local, genéticos, meméticos, enfriamiento simulado e ILS | C++17 · CMake |
-
-## 📚 Lo que estoy aprendiendo
-
-- Aprendizaje automático y redes neuronales con Python
-- Metaheurísticas y optimización
-- Gráficos 3D con Godot
-- Sistemas basados en conocimiento (CLIPS y ontologías)
-- Algoritmos de búsqueda e inteligencia artificial para juegos
