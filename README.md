@@ -11,7 +11,6 @@ Me gusta crear software y analizar datos, y usar las matemáticas para resolver 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-nativa-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Proyecto-en%20equipo%20(5)-1d4ed8?style=for-the-badge" alt="Equipo de 5">
   <img src="https://img.shields.io/badge/NPI-UGR-b91c1c?style=for-the-badge" alt="NPI · UGR">
 </p>
 
