@@ -8,12 +8,6 @@ Me gusta crear software y analizar datos, y usar las matemáticas para resolver 
 
 ## ⭐ Proyecto destacado: ETSIIT Go
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-nativa-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/NPI-UGR-b91c1c?style=for-the-badge" alt="NPI · UGR">
-</p>
-
 **[ETSIIT Go](https://github.com/dsegura201/ETSIIT-Go)** es una aplicación **Android nativa** que funciona como punto de información de la **ETSIIT** (UGR). La hicimos en grupo, entre 5 personas, para la asignatura **Nuevos Paradigmas de Interacción (NPI)**.
 
 - 🏫 **Pantalla de inicio** con la fachada de la escuela, buscador, tarjeta de la próxima clase y accesos rápidos.
