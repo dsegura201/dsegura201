@@ -1,4 +1,4 @@
-# Hola, soy David 👋
+# Hi, I'm David 👋
 
 **Computer Science and Mathematics double degree student · University of Granada (UGR)**
 
